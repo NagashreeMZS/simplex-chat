@@ -21,7 +21,8 @@
 
 
 
-module Simplex.Chat.Operators where
+module Simplex.Chat.Operators 
+
 
 import Control.Applicative ((<|>))
 import Data.Aeson (FromJSON (..), ToJSON (..))
